@@ -42,6 +42,7 @@ public class AllTests
         suite.addTest( EventDeliveryTests.suite() );
         suite.addTest( AliasingSystemTests.suite() );
         suite.addTest( ProjectFacetGroupsTests.suite() );
+        suite.addTest( JavaFacetVersionTests.suite() );
         
         return suite;
     }
